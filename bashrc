@@ -158,3 +158,11 @@ function claude-local-select {
     fi
 }
 
+
+
+#
+# ls -la | sumcol 5 
+#
+function sumcol() {
+    awk -v col="${1:-1}" '{sum += $col} END {print sum}'
+}
